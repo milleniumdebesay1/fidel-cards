@@ -1,4 +1,4 @@
-TIGRINYA FIDEL CARDS – SET-UP GUIDE
+KIDUS FIDEL – MILLENIUM: SET-UP GUIDE
 ====================================
 
 What's in this folder
@@ -70,9 +70,9 @@ A "Listen" button then appears on that card and in the quiz.
   ሙ  mu   ሙሴ         -> audio/1219.mp3
   ሚ  mi   ሚካኤል       -> audio/121a.mp3
   ማ  ma   ማርያም       -> audio/121b.mp3
-  ሜ  me   ሜዳ         -> audio/121c.mp3
-  ም  mə   ምድሪ        -> audio/121d.mp3
-  ሞ  mo   ሞሶብ        -> audio/121e.mp3
+  ሜ  me   ሜሮን        -> audio/121c.mp3
+  ም  mə   ምስጢር       -> audio/121d.mp3
+  ሞ  mo   ሞገስ        -> audio/121e.mp3
   ረ  rä   ረቡዕ        -> audio/1228.mp3
   ሩ  ru   ሩት         -> audio/1229.mp3
   ሪ  ri   ሪባን        -> audio/122a.mp3
