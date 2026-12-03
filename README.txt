@@ -45,55 +45,38 @@ Record each word (Voice Memos is fine), convert it to .mp3, and name it with the
 code below. Put the files in the audio/ folder and upload again.
 A "Listen" button then appears on that card and in the quiz.
 
-  ሀ  hä   ሀሌሉያ       -> audio/1200.mp3
-  ሁ  hu   ሁዳዴ        -> audio/1201.mp3
-  ሂ  hi   ሂወት        -> audio/1202.mp3
-  ሃ  ha   ሃይማኖት      -> audio/1203.mp3
-  ሄ  he   ሄኖክ        -> audio/1204.mp3
-  ህ  hə   ህጻን        -> audio/1205.mp3
-  ሆ  ho   ሆሳዕና       -> audio/1206.mp3
-  ለ  lä   ለዋህ        -> audio/1208.mp3
-  ሉ  lu   ሉቃስ        -> audio/1209.mp3
-  ሊ  li   ሊባኖስ       -> audio/120a.mp3
-  ላ  la   ላምባ        -> audio/120b.mp3
-  ሌ  le   ሌዊ         -> audio/120c.mp3
-  ል  lə   ልደት        -> audio/120d.mp3
-  ሎ  lo   ሎጥ         -> audio/120e.mp3
-  ሐ  ḥä   ሐዋርያ       -> audio/1210.mp3
-  ሑ  ḥu   ሑጻ         -> audio/1211.mp3
-  ሒ  ḥi   ሒሳብ        -> audio/1212.mp3
-  ሓ  ḥa   ሓዊ         -> audio/1213.mp3
-  ሔ  ḥe   ሔዋን        -> audio/1214.mp3
-  ሕ  ḥə   ሕብስቲ       -> audio/1215.mp3
-  ሖ  ḥo   ሖሬብ        -> audio/1216.mp3
-  መ  mä   መስቀል       -> audio/1218.mp3
-  ሙ  mu   ሙሴ         -> audio/1219.mp3
-  ሚ  mi   ሚካኤል       -> audio/121a.mp3
-  ማ  ma   ማርያም       -> audio/121b.mp3
-  ሜ  me   ሜሮን        -> audio/121c.mp3
-  ም  mə   ምስጢር       -> audio/121d.mp3
-  ሞ  mo   ሞገስ        -> audio/121e.mp3
-  ረ  rä   ረቡዕ        -> audio/1228.mp3
-  ሩ  ru   ሩት         -> audio/1229.mp3
-  ሪ  ri   ሪባን        -> audio/122a.mp3
-  ራ  ra   ራሄል        -> audio/122b.mp3
-  ሬ  re   ሬድዮ        -> audio/122c.mp3
-  ር  rə   ርግቢ        -> audio/122d.mp3
-  ሮ  ro   ሮሜ         -> audio/122e.mp3
-  ሰ  sä   ሰሎሞን       -> audio/1230.mp3
-  ሱ  su   ሱራፌል       -> audio/1231.mp3
-  ሲ  si   ሲና         -> audio/1232.mp3
-  ሳ  sa   ሳሙኤል       -> audio/1233.mp3
-  ሴ  se   ሴት         -> audio/1234.mp3
-  ስ  sə   ስእሊ        -> audio/1235.mp3
-  ሶ  so   ሶምሶን       -> audio/1236.mp3
-  ሸ  šä   ሸውዓተ       -> audio/1238.mp3
-  ሹ  šu   ሹም         -> audio/1239.mp3
-  ሺ  ši   ሺሕ         -> audio/123a.mp3
-  ሻ  ša   ሻሂ         -> audio/123b.mp3
-  ሼ  še   ሼፍ         -> audio/123c.mp3
-  ሽ  šə   ሽምዓ        -> audio/123d.mp3
-  ሾ  šo   ሾፌር        -> audio/123e.mp3
+  ሆ  ho    ሆሳዕና             -> audio/1206.mp3
+  ሊ  li    ሊባኖስ             -> audio/120a.mp3
+  ሐ  ḥä    ሐዋርያት            -> audio/1210.mp3
+  መ  mä    መስቀል             -> audio/1218.mp3
+  ረ  rä    ረቡዕ              -> audio/1228.mp3
+  ሰ  sä    ሰሙነ ሕማማት         -> audio/1230.mp3
+  ሸ  šä    ሸውዓተ ምስጢራት       -> audio/1238.mp3
+  ቀ  qä    ቀሺ               -> audio/1240.mp3
+  ቐ  qhä   መቕደስ             -> audio/1250.mp3
+  በ  bä    በገና              -> audio/1260.mp3
+  ቪ  vi    ቪዲዮ              -> audio/126a.mp3
+  ተ  tä    ተዋሕዶ             -> audio/1270.mp3
+  ቸ  čä    ቸ                -> audio/1278.mp3
+  ነ  nä    ነነዌ              -> audio/1290.mp3
+  ኘ  ñä    ኘ                -> audio/1298.mp3
+  ኣ  a     ኣባ ገብረ ክርስቶስ     -> audio/12a3.mp3
+  ከ  kä    ከበሮ              -> audio/12a8.mp3
+  ኸ  xä    መልኣኽ             -> audio/12b8.mp3
+  ወ  wä    ወንጌል             -> audio/12c8.mp3
+  ዓ  ʿa    ዓቢይ ጾም           -> audio/12d3.mp3
+  ዘ  zä    ዘመነ ጽጌ           -> audio/12d8.mp3
+  ዠ  žä    ዠ                -> audio/12e0.mp3
+  የ  yä    የሱስ              -> audio/12e8.mp3
+  ደ  dä    ደብረ ታቦር          -> audio/12f0.mp3
+  ጅ  jə    ጅግና              -> audio/1305.mp3
+  ገ  gä    ገዳም              -> audio/1308.mp3
+  ጥ  ṭə    ጥምቀት             -> audio/1325.mp3
+  ጨ  č̣ä   ጨው               -> audio/1328.mp3
+  ጰ  p̣ä   ጰራቅሊጦስ           -> audio/1330.mp3
+  ጸ  ṣä    ጸናጽል             -> audio/1338.mp3
+  ፍ  fə    ፍልሰታ             -> audio/134d.mp3
+  ፓ  pa    ፓትርያርክ           -> audio/1353.mp3
 
 STEP 5 – Updating later
 When I give you new letter families, replace index.html, then open sw.js and
