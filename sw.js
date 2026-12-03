@@ -1,5 +1,5 @@
 // Keeps the app working offline. Change VERSION whenever you upload new files.
-const VERSION='kidus-fidel-v3';
+const VERSION='kidus-fidel-v4';
 const FILES=['./','index.html','config.js','manifest.json','icons/icon-192.png','icons/icon-512.png',
  'fonts/noto-serif-ethiopic-ethiopic-900-normal.woff2','fonts/noto-sans-ethiopic-ethiopic-700-normal.woff2',
  'fonts/inter-latin-400-normal.woff2','fonts/inter-latin-600-normal.woff2','fonts/inter-latin-700-normal.woff2'];
